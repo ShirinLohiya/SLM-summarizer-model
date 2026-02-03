@@ -1,0 +1,11 @@
+torch
+transformers
+datasets
+pandas
+evaluate
+absl-py
+rouge_score
+nltk
+sentencepiece
+accelerate
+streamlit

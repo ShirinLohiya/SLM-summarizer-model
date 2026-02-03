@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+trained_model/
+trained_slm/
+sample_doc.txt
+temp_doc.txt
+.ipynb_checkpoints/
+venv/
+.env
